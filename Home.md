@@ -75,6 +75,7 @@ The project works.  The next tasks in addition are:
 
 * Obtain a full 24 hours of data logger trace to analyse and document its behaviour
 * Setup source control for the project
+* Document the snags and lessons learned so far
 * Using knowledge gained, start a cohesive design
 * Aim to abstract the UART layer to allow automated testing
 

@@ -73,6 +73,7 @@ There are lots more POCs to do:
 
 The project works.  The next tasks in addition are:
 
+* Care needs to be taken around signed/unsigned data in the register parsing
 * Obtain a full 24 hours of data logger trace to analyse and document its behaviour
 * Setup source control for the project
 * Document the snags and lessons learned so far

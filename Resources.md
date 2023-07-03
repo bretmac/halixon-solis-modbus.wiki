@@ -1,4 +1,3 @@
-# Resources
 
 [Modbus.org](https://modbus.org)
 

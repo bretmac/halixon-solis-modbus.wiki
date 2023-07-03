@@ -1,4 +1,4 @@
-# Welcome to the Halixon Solis Modbus wiki!
+# Welcome to the Halixon Modbus wiki!
 
 
 ## SUPPORT
@@ -19,7 +19,7 @@ Your support is much appreciated.
 
 ## Project Objectives
 
-Halixon Solis Modbus will provide a mechanism to allow Solis/Ginlong inverter users to:
+Halixon Modbus will provide a mechanism to allow Solis/Ginlong inverter users to:
 
 * Send Solis RS485 Modbus RTU data to an MQTT broker in realtime (target is every 5 seconds)
 * Keep your SolisCloud data logger and SolisCloud access

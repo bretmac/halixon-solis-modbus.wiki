@@ -1,6 +1,6 @@
 # Proof of Concept - Register Dump
 
-2022-07-03 was the first time a full register dump was obtained from the inverter and parsed.
+2023-07-03 was the first time a full register dump was obtained from the inverter and parsed.
 
 300 registers (33000 thru 33299) were read with 6 read commands, each requesting 50 registers.  159 values were parsed.
 

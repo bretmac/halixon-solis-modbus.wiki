@@ -5,7 +5,7 @@
 
 This project has already taken more than 100 hours to just get the proof of concepts working and will take hundreds more to complete.  
 
-You can support me (and motivate me!) by buying Solis RS485 connectors from my eBay account (these are required to allow access to the data logger port):
+You can support me (and motivate me!) by buying RS485 connectors compatible with the Solis inverter from my eBay account (these are required to allow access to the data logger port):
 
 [Solis RS485 Connectors - Exceedconn EC04681-2023-BF](https://www.ebay.co.uk/itm/204361478937)
 

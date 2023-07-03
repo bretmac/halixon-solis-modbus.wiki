@@ -28,6 +28,9 @@ Halixon Modbus will provide a mechanism to allow Solis/Ginlong inverter users to
 
 Other exciting features will be added to this list.  Numerous proof of concept work is currently underway.
 
+It is expected this solution could be integrated into Home Assistant, though my knowledge is limited.
+
+
 ## Platform
 
 * Uses the abundant ESP32 S3 microcontroller with built-in WiFi
@@ -37,6 +40,43 @@ Other exciting features will be added to this list.  Numerous proof of concept w
 * 2 x Xtensa® 32-bit LX7 running at 240Mhz
 * Written in C
 * Uses the esp-idf V5.x framework
+* FreeRTOS
 
 
+## Status
+
+Check out the Development System page to see the hardware in action.  This is working as expected and pretty much has worked "out the box".
+
+The software development is the core task.  The proof of concept codebase is around 2,000 lines of code at this time.  None of which will make production.
+
+The ESP32, esf-idf and FreeRTOS are new to me.  All tasks are considered low confidence so a proof of concept must first take place.
+
+Examples:
+
+* Using the UART in RS485 mode
+* Learning Modbus RTU protocol
+* Sending commands / receiving responses
+* Event handing using xQueue
+* Task creation / management
+* Logging
+* and so on ...
+
+There are lots more POCs to do:
+
+* WiFi connection management
+* Non-volatile storage for settings
+* Over the air firmware updates
+* Unit testing
+* Component testing
+* System testing
+* and so on ...
+
+The project works.  The next tasks in addition are:
+
+* Obtain a full 24 hours of data logger trace to analyse and document its behaviour
+* Setup source control for the project
+* Using knowledge gained, start a cohesive design
+* Aim to abstract the UART layer to allow automated testing
+
+The current mindset is to use the xQueue for task communication and data transfer between major components.
 

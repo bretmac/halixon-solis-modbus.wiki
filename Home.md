@@ -45,7 +45,7 @@ It is expected this solution could be integrated into Home Assistant, though my 
 
 ## Status
 
-Check out the [https://github.com/bretmac/halixon-solis-modbus/wiki/Development-System](Development System) page to see the hardware in action.  This is working as expected and pretty much has worked "out the box".
+Check out the [Development System](https://github.com/bretmac/halixon-solis-modbus/wiki/Development-System) page to see the hardware in action.  This is working as expected and pretty much has worked "out the box".
 
 The software development is the core task.  The proof of concept codebase is around 2,000 lines of code at this time.  None of which will make production.
 

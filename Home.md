@@ -47,7 +47,7 @@ It is expected this solution could be integrated into Home Assistant, though my 
 
 Check out the [Development System](https://github.com/bretmac/halixon-solis-modbus/wiki/Development-System) page to see the hardware in action.  This is working as expected and pretty much has worked "out the box".
 
-The software development is the core task.  The proof of concept codebase is around 2,000 lines of code at this time.  None of which will make production.
+The software development is the core task.  The proof of concept codebase is around 2,000 lines of code at this time.  None of which will make production.  The system was able to read and parse 159 values out of the first 300 registers starting from 33000 see [Register Dump](https://github.com/bretmac/halixon-solis-modbus/wiki/First-Register-Dump).
 
 The ESP32, esf-idf and FreeRTOS are new to me.  All tasks are considered low confidence so a proof of concept must first take place.
 

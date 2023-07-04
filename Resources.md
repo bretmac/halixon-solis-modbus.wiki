@@ -7,7 +7,7 @@
 
 Pin|Description
 ---|---
-|1|5V|
-|2|GND|
-|3|RS485 D+ (A)|
-|4|RS485 D- (B)|
+1|5V
+2|GND
+3|RS485 D+ (A)
+4|RS485 D- (B)

@@ -11,3 +11,5 @@ Pin|Description
 2|GND
 3|RS485 D+ (A)
 4|RS485 D- (B)
+
+![male connector small](https://github.com/bretmac/halixon-solis-modbus/assets/44399243/0b50f5f4-d485-48da-9569-dd2e0d9c6ace)

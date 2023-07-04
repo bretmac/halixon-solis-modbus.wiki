@@ -4,7 +4,7 @@ It's a very fragile rats nest of wires... but it works!
 
 Development and testing is against my S3-WIFI-ST data logger, S5-EH1P3.6K-L hybrid inverter, Salae Logic analyser.
 
-ESP32 S3 N2R8 clone and SP3485 RS485 3.3V transceiver.
+ESP32 S3 N8R2 clone and SP3485 RS485 3.3V transceiver.
 
 Visual Studio Code IDE
 

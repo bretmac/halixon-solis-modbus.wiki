@@ -5,7 +5,8 @@
 
 ## Solis RS485 Data Logger Pinout
 
-|Pin|Description|
+Pin|Description
+---|---
 |1|5V|
 |2|GND|
 |3|RS485 D+ (A)|

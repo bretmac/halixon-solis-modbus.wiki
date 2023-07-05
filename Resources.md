@@ -36,3 +36,9 @@ On my system the potential difference between 5V and GND was 5.11 volts and 3.35
 [VSCode ESP Extensions](https://github.com/espressif/vscode-esp-idf-extension/blob/master/docs/tutorial/install.md)
 
 [FreeRTOS](https://www.freertos.org/)
+
+
+
+## ESP32
+
+![ESP32-S3_DevKitC-1_pinlayout_v1 1](https://github.com/bretmac/halixon-solis-modbus/assets/44399243/e80f59e9-d91d-4c65-b65b-3a4ec990ee7a)

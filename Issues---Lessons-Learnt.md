@@ -1,0 +1,15 @@
+# ESP-IDF
+
+During the configuration of the ESF-IDF Visual Studio Code extension this message kept on appearing:
+
+"C:\Espressif\tools\idf-python\3.11.2\python.exe -m pip" is not valid. (ERROR_INVALID_PIP)
+
+![ESP-IDF Install Issues](https://github.com/bretmac/halixon-solis-modbus/assets/44399243/46981893-fbac-4290-ad1d-4416fa822855)
+
+
+A Google search found this:
+
+C:\Espressif\tools\idf-python\3.11.2\python.exe -m ensurepip --upgrade
+
+It fixed the problem.
+

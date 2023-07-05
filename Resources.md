@@ -1,7 +1,11 @@
+## Modbus
 
 [Modbus.org](https://modbus.org)
 
+[Modbus Serial Line Protocol and Implementation Guide V1.02](https://modbus.org/docs/Modbus_over_serial_line_V1_02.pdf)
+
 [Modbus Application Protocol V1.1b3](https://modbus.org/docs/Modbus_Application_Protocol_V1_1b3.pdf)
+
 
 ## Solis RS485 Data Logger Pinout
 

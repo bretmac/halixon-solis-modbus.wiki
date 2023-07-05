@@ -25,3 +25,4 @@ On my system the potential difference between 5V and GND was 5.11 volts and 3.35
 ## Hardware
 
 [MaxLinear SP3485](https://assets.maxlinear.com/web/documents/sp3485.pdf)
+[Salae Logic Analyser](https://www.saleae.com/)

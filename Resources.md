@@ -20,3 +20,8 @@ On my system the potential difference between 5V and GND was 5.11 volts and 3.35
 
 
 ![male connector small](https://github.com/bretmac/halixon-solis-modbus/assets/44399243/0b50f5f4-d485-48da-9569-dd2e0d9c6ace)
+
+
+## Hardware
+
+[MaxLinear SP3485](https://assets.maxlinear.com/web/documents/sp3485.pdf)

@@ -44,3 +44,5 @@ On my system the potential difference between 5V and GND was 5.11 volts and 3.35
 ## ESP32
 
 ![ESP32-S3_DevKitC-1_pinlayout_v1 1](https://github.com/bretmac/halixon-solis-modbus/assets/44399243/e80f59e9-d91d-4c65-b65b-3a4ec990ee7a)
+
+[ESP32-S3-DevKitC-1 Schematic](https://dl.espressif.com/dl/schematics/SCH_ESP32-S3-DevKitC-1_V1.1_20221130.pdf)

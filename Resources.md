@@ -37,6 +37,8 @@ On my system the potential difference between 5V and GND was 5.11 volts and 3.35
 
 [FreeRTOS](https://www.freertos.org/)
 
+[ESP-IDF Programming Guide](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/)
+
 
 
 ## ESP32

@@ -28,6 +28,9 @@ On my system the potential difference between 5V and GND was 5.11 volts and 3.35
 
 [Salae Logic Analyser](https://www.saleae.com/)
 
+
+## Environments and Frameworks
+
 [ESP-IDF Windows Installer Download](https://dl.espressif.com/dl/esp-idf/)
 
 [VSCode ESP Extensions](https://github.com/espressif/vscode-esp-idf-extension/blob/master/docs/tutorial/install.md)

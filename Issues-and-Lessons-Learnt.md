@@ -9,7 +9,7 @@ During the configuration of the ESF-IDF Visual Studio Code extension this messag
 
 A Google search found this:
 
-C:\Espressif\tools\idf-python\3.11.2\python.exe -m ensurepip --upgrade
+`C:\Espressif\tools\idf-python\3.11.2\python.exe -m ensurepip --upgrade`
 
 It fixed the problem.
 

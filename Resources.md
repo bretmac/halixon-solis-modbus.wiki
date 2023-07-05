@@ -35,3 +35,4 @@ On my system the potential difference between 5V and GND was 5.11 volts and 3.35
 
 [VSCode ESP Extensions](https://github.com/espressif/vscode-esp-idf-extension/blob/master/docs/tutorial/install.md)
 
+[FreeRTOS](https://www.freertos.org/)

@@ -141,3 +141,6 @@ My first register dump reads registers in blocks of 50 (100 bytes) which reduces
 Starting Address|Number of Registers|Register Range
 ---|---|---
 0x88B8 (35000)|1|35000
+0x80E8 (33000)|25|33000 - 33024
+0x8101 (33025)|25|33025 - 33049
+0x811A (33050)|25|33050 - 33074

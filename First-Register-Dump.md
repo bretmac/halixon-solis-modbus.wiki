@@ -171,3 +171,7 @@ meter_grid_frequency: 50.00Hz
 total_consume_energy: 762.56kWh
 total_active_energy: 1087.92kWh
 ```
+
+## Observations / Validation
+
+meter_current (register 33129) is not correct.  It would appear it's a copy of meter_ac_current except the scale is not correct (10 times too big).

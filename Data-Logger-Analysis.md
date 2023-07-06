@@ -114,12 +114,12 @@ Time Offset|Sent By|Data|CRC Status|Notes
 01:37.019|Data Logger|`0A 04 0B B7 00 19 82 B9`|Pass
 01:39.013|Data Logger|`0A 04 80 E8 00 19 99 4F`|Pass
 01:41.030|Data Logger|`7E 0A A1 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 AB`|Fail
-01:44.013|Data Logger|`01 10 AA 52 00 02 04 00 03 00 58 00 17`|Pass
-01:44.122|Inverter|`01 90 03 0C 01`|Pass
+01:44.013|Data Logger|`01 10 AA 52 00 02 04 00 03 00 58 00 17`|Pass|**ID:** (0x01) - 1<br />**Function:** (0x10) -  Write Multiple Registers<br />**Starting Address:** (0xAA52) - 43602<br />**Quantity of Input Registers:** (0x0002) - 1<br />WiFi Status & Signal Strength.
+01:44.122|Inverter|`01 90 03 0C 01`|Pass|**ID:** (0x01) - 1<br />NAK<br />**Exception Code:** (0x03) - 3
 02:00.001|Data Logger|`01 10 AA 52 00 02 04 00 03 00 58 00 17`|Pass
 02:00.128|Inverter|`01 90 03 0C 01`|Pass
 03:00.003|Data Logger|`01 10 AA 52 00 02 04 00 03 00 58 00 17`|Pass
 03:00.129|Inverter|`01 90 03 0C 01`|Pass
 04:00.002|Data Logger|`01 10 AA 52 00 02 04 00 03 00 58 00 17`|Pass
 04:00.218|Inverter|`01 90 03 0C 01`|Pass
-04:59.996|Data Logger|`01 04 88 B8 00 01 9A 4F`|Pass
+04:59.996|Data Logger|`01 04 88 B8 00 01 9A 4F`|Pass|Shown here to demonstrate this is the same frame as offset 00:00.000

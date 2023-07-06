@@ -141,8 +141,8 @@ My first register dump reads registers in blocks of 50 (100 bytes) which reduces
 Starting Address|Number of Registers|Register Range|Notes
 ---|---|---|---
 0x88B8 (35000)|1|35000
-0x80E8 (33000)|25|33000 - 33024
-0x8101 (33025)|25|33025 - 33049
+0x80E8 (33000)|25|33000 - 33024|The date is in this block
+0x8101 (33025)|25|33025 - 33049|The time is in this block.  Could be problems on midnight rollover?
 0x811A (33050)|25|33050 - 33074
 0x8133 (33075)|25|33075 - 33099
 0x8150 (33104)|25|33104 - 33128|4 registers skipped

@@ -15,7 +15,7 @@ Using 2 x FT232 TTL to USB devices and a .NET6 console application to listen to 
 
 ## A Word of Caution
 
-The S3-WIFI-ST is a black box, right?  Only Solis knows its behavior.  This is a snapshot made over a very short period of time, on one inverter model and one WiFi logger, running one particular version of firmware.  It's impossible for me to validate that the behavior would be the same, for example, on a non-hybrid inverter, or a different model, of with different firmware, ...
+The S3-WIFI-ST is a black box, right?  Only Solis knows its behavior.  This is a snapshot made over a very short period of time, on one inverter model and one WiFi logger, running one particular version of firmware.  It's impossible for me to validate that the behavior would be the same, for example, on a non-hybrid inverter, or a different model, or with different firmware, ...
 
 
 ## A Second Word of Caution
@@ -46,8 +46,8 @@ Format: minute:second.millisecond
 Time Offset|Sent By|Data|CRC Status|Notes
 ---|---|---|---|---
 00:00.000|Data Logger|`01 04 88 B8 00 01 9A 4F`|Pass|**ID:** (0x01) - 1<br />**Function:** (0x04) - Read Input Registers<br />**Starting Address:** (0x88BD) - 35000<br />**Quantity of Input Registers:** (0x0001) - 1
-00:00.140|Inverter|`01 04 02 20 30 A0 E4`|Pass
-00:00.233|Data Logger|`01 04 80 E8 00 19 98 34`|Pass
+00:00.140|Inverter|`01 04 02 20 30 A0 E4`|Pass|Register value: 0x2030 (1 phase low voltage energy storage inverter)
+00:00.233|Data Logger|`01 04 80 E8 00 19 98 34`|Pass|**ID:** (0x01) - 1<br />**Function:** (0x04) - Read Input Registers<br />**Starting Address:** (0x80E8) - 33000<br />**Quantity of Input Registers:** (0x0019) - 25
 00:00.420|Inverter|`01 04 32 31 02 00 37 00 3D 00 01 36 30 33 31 30 32 30 32 32 37 30 34 30 31 31 36 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 17 00 07 00 06 08 5F`|Pass
 00:00.529|Data Logger|`01 04 81 01 00 19 48 3C`|Pass
 00:00.810|Inverter|`01 04 32 00 0F 00 10 00 0A 00 00 00 00 0D 8C 00 00 00 83 00 00 03 14 00 63 00 D7 00 00 0B 5D 00 00 02 2F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 84 6C E2`|Pass

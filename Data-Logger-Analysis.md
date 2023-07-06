@@ -146,3 +146,5 @@ Starting Address|Number of Registers|Register Range|Notes
 0x811A (33050)|25|33050 - 33074
 0x8133 (33075)|25|33075 - 33099
 0x8150 (33104)|25|33104 - 33128|4 registers skipped
+0x816C (33132)|25|33132 - 33156|3 registers skipped
+0x8188 (33160)|25|33160 - 33184|3 registers skipped

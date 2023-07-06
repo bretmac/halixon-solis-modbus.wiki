@@ -125,3 +125,13 @@ Time Offset|Sent By|Data|CRC Status|Notes
 04:00.002|Data Logger|`01 10 AA 52 00 02 04 00 03 00 58 00 17`|Pass
 04:00.218|Inverter|`01 90 03 0C 01`|Pass
 04:59.996|Data Logger|`01 04 88 B8 00 01 9A 4F`|Pass|Shown here to demonstrate this is the same frame as offset 00:00.000
+
+
+## Observations
+
+The data required for SolisCloud for my inverter takes just 4.815 seconds from the origin.
+
+The logger spends from 4.815 seconds through to 1:44 looking for IDs 1 thru 9.
+
+My first register dump reads registers in blocks of 50 (100 bytes) which reduces the time required even further.
+

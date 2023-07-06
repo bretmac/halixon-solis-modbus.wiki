@@ -150,5 +150,5 @@ Starting Address|Number of Registers|Register Range|Notes
 0x8188 (33160)|25|33160 - 33184|3 registers skipped
 0x81BD (33213)|25|33213 - 33237|29 registers skipped
 0x81D6 (33238)|20|33238 - 33257|20 registers in this block
-0x81E2 (33250)|25|33250 - 33274
+0x81E2 (33250)|25|33250 - 33274|8 registers overlap
 0x81FB (33275)|25|33275 - 33299

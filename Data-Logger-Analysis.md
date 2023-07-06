@@ -57,9 +57,9 @@ Time Offset|Sent By|Data|CRC Status|Notes
 00:01.636|Inverter|`01 04 32 00 00 00 30 00 00 00 00 00 00 04 2E FF FF FF F6 00 00 04 2E 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 01 49 13 81 00 03 F8 2F 00 00 00 08 00 00 33 99`|Pass|25 registers returned
 00:01.776|Data Logger|`01 04 81 50 00 19 19 ED`|Pass|**ID:** (0x01) - 1<br />**Function:** (0x04) - Read Input Registers<br />**Starting Address:** (0x8150) - 33104<br />**Quantity of Input Registers:** (0x0019) - 25
 00:02.008|Inverter|`01 04 32 2A F8 03 E8 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 08 00 00 00 00 00 00 00 00 00 1C 65 7E 09 84 43 9B`|Pass|25 registers returned
-00:02.147|Data Logger|`01 04 81 6C 00 19 D9 E1`|Pass
+00:02.147|Data Logger|`01 04 81 6C 00 19 D9 E1`|Pass|**ID:** (0x01) - 1<br />**Function:** (0x04) - Read Input Registers<br />**Starting Address:** (0x816C) - 33132<br />**Quantity of Input Registers:** (0x0019) - 25
 00:02.411|Inverter|`01 04 32 00 01 01 FD 00 14 00 01 0D 3A 09 8F 00 30 00 64 00 64 13 9F 00 0B 00 00 01 F4 00 00 00 00 03 ED 00 00 00 00 00 65 00 00 04 46 00 00 00 00 00 00 00 00 94 FF`|Pass|25 registers returned
-00:02.580|Data Logger|`01 04 81 88 00 19 99 D6`|Pass
+00:02.580|Data Logger|`01 04 81 88 00 19 99 D6`|Pass|**ID:** (0x01) - 1<br />**Function:** (0x04) - Read Input Registers<br />**Starting Address:** (0x8188) - 33160<br />**Quantity of Input Registers:** (0x0019) - 25
 00:02.908|Inverter|`01 04 32 00 04 00 00 04 20 00 1E 00 1E 00 00 04 CD 00 14 00 2A 00 00 02 FB 00 01 00 04 00 00 04 49 00 08 00 1B 00 00 0D 04 00 53 00 CC 00 00 00 00 0B 9F 00 00 AB A5`|Pass|25 registers returned
 00:03.079|Data Logger|`01 04 81 BD 00 19 89 D8`|Pass
 00:03.404|Inverter|`01 04 32 00 11 00 0A 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0D E2`|Pass|25 registers returned

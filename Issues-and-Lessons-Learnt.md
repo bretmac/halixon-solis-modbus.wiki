@@ -13,3 +13,9 @@ A Google search found this:
 
 It fixed the problem.
 
+
+# Serial Port Logging
+
+.NET 6 you need to install the Microsoft.Windows.Compatibility from nuget in order to use SerialPort.
+
+I need to look at a cross platform approach instead of doing this.

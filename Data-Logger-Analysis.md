@@ -137,3 +137,7 @@ The remainder of the tine the logger sends WiFi status & signal strength on the 
 
 My first register dump reads registers in blocks of 50 (100 bytes) which reduces the time required even further.
 
+## Registers Read Summary
+Starting Address|Number of Registers|Register Range
+---|---|---
+0x88B8 (35000)|1|35000

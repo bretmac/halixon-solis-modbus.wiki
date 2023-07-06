@@ -38,8 +38,8 @@ The data logger appears to scan for 10 inverters (ID 1 through 10).
 
 ## 300 Second Window Analysis
 
-Date|Offset|Sent By|Data|CRC Status
----|---|---|---|---
+Offset|Sent By|Data|CRC Status
+---|---|---|---
 00:00.000|Data Logger|`01 04 88 B8 00 01 9A 4F`|Pass
 00:00.140|Inverter|`01 04 02 20 30 A0 E4`|Pass
 00:00.233|Data Logger|`01 04 80 E8 00 19 98 34`|Pass

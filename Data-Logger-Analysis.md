@@ -133,5 +133,7 @@ The data required for SolisCloud for my inverter takes just 4.815 seconds from t
 
 The logger spends from 4.815 seconds through to 1:44 looking for IDs 1 thru 9.
 
+The remainder of the tine the logger sends WiFi status & signal strength on the minute, every minute, but not the 5th minute.
+
 My first register dump reads registers in blocks of 50 (100 bytes) which reduces the time required even further.
 

@@ -6,6 +6,8 @@
 
 [Modbus Application Protocol V1.1b3](https://modbus.org/docs/Modbus_Application_Protocol_V1_1b3.pdf)
 
+[Modbus Parser](https://rapidscada.net/modbus/)
+
 [Online CRC Calculator](https://www.lammertbies.nl/comm/info/crc-calculation)
 
 

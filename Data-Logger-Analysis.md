@@ -45,7 +45,11 @@ Format: minute:second.millisecond
 
 Time Offset|Sent By|Data|CRC Status|Notes
 ---|---|---|---|---
-00:00.000|Data Logger|`01 04 88 B8 00 01 9A 4F`|Pass
+00:00.000|Data Logger|`01 04 88 B8 00 01 9A 4F`|Pass|
+ID: (0x01) - 1
+Function: (0x04) - Read Input Registers
+Starting Address: (0x88BD) - 35000
+Quantity of Input Registers: (0x0001) - 1
 00:00.140|Inverter|`01 04 02 20 30 A0 E4`|Pass
 00:00.233|Data Logger|`01 04 80 E8 00 19 98 34`|Pass
 00:00.420|Inverter|`01 04 32 31 02 00 37 00 3D 00 01 36 30 33 31 30 32 30 32 32 37 30 34 30 31 31 36 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 17 00 07 00 06 08 5F`|Pass

@@ -42,6 +42,8 @@ The time offset was determined by the pattern which appears to be at the start o
 
 Format: minute:second.millisecond
 
+Notes that are blank are merely repeated packets, but for a different server ID.
+
 
 Time Offset|Sent By|Data|CRC Status|Notes
 ---|---|---|---|---

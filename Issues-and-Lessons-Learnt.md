@@ -21,7 +21,7 @@ It fixed the problem.
 I need to look at a cross platform approach instead of doing this.
 
 
-# Visual Studio C/C++ IntelliSense Errors
+# Visual Studio Code C/C++ IntelliSense Errors
 
 After creating a new project I kept getting this error in the "Problems" window of Visual Studio Code:
 

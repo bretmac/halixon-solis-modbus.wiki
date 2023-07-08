@@ -40,3 +40,21 @@ View/Command Palette...
 This adds this attribute ```"compileCommands": "${workspaceFolder}/build/compile_commands.json"``` to the ```.vscode\c_cpp_properties.json``` file.
 
 Problem solved.
+
+# ESP-IDF UART Example Project
+
+I fought with the UART for quite some time.  There are various problems with the uart_events example project which I finally solved.
+
+Firstly the 2048 stack size is not enough.  The program kept on crashing and doing really weird things.  After changing the stack size to 4096 the program was stable.
+
+The second issue is really buggy UART code in the framework.  During the proof of concept code the system behaved very randomly.
+
+The example does not initialise the UART in the correct order.  The only reliable sequence I found is as follows:
+
+```
+   uart_set_pin(...);
+
+   uart_param_config(...);
+
+   uart_driver_install(...);
+```

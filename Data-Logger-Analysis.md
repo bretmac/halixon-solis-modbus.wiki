@@ -131,7 +131,7 @@ Time Offset|Sent By|Data|CRC Status|Notes
 
 The data required for SolisCloud for my inverter takes just 4.815 seconds from the origin.
 
-The logger spends from 4.815 seconds through to 1:44 looking for IDs 1 thru 9.
+The logger spends from 4.815 seconds through to 1:44 looking for IDs 2 thru 10.
 
 The remainder of the tine the logger sends WiFi status & signal strength on the minute, every minute, but not the 5th minute.
 

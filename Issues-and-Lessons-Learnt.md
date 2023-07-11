@@ -58,3 +58,7 @@ The example does not initialise the UART in the correct order.  The only reliabl
 
    uart_driver_install(...);
 ```
+
+# Setting Project Version
+
+[Setting the Project Version](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/misc_system_api.html#app-version)

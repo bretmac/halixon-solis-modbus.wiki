@@ -62,3 +62,19 @@ The example does not initialise the UART in the correct order.  The only reliabl
 # Setting Project Version
 
 [Setting the Project Version](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/misc_system_api.html#app-version)
+
+# ESP32 UART Event Behaviour
+
+I did not see this during the proof of concept testing but am seeing it now whilst eavesdropping on the Eastron SDM120-Modbus meter.
+
+There are two issues that are important:
+
+## Issue 1 - FIFO Size
+
+The UART FIFO is 128 bytes and the receive threshold defaults to 120.  This means received data more that 120 bytes will get fragmented.  I think there is a bug in the framework too as the receive buffer length on uart_driver_install() has to be one byte bigger than this, else you get an error message logged. Logic tells me this should be >= and not >.  Values higher than this cause a FIFO overflow error event.   The receive buffer size supplied to the drive install is a ring buffer and is used and will start to fill if no read operation takes place.
+
+## Issue 2 - Event Timing
+
+Upon eavesdropping the Eastron meter returns 2 registers with only an 8ms latency from the stop bit from the command to the start bit of the response.  The ESP-IDF gives me one receive event with all the bytes from the command and response.   When the inverter is querying a larger register dump the latency was around 26ms and two events are fired, one for the command bytes and the other for the response.
+
+This is not seen on the logger proof of concept, of course, since the software controls that delay.  For eavesdropping through - some logic will be needed to split packets, and potentially concatenate fragmented packets.

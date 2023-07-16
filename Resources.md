@@ -30,6 +30,9 @@ On my system the potential difference between 5V and GND was 5.11 volts and 3.35
 
 [MaxLinear SP3485](https://assets.maxlinear.com/web/documents/sp3485.pdf)
 
+[CH343 USB UART](https://github.com/bretmac/halixon-solis-modbus/files/12064935/CH343DS1.PDF)
+
+
 [Salae Logic Analyser](https://www.saleae.com/)
 
 

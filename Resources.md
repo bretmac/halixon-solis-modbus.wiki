@@ -32,7 +32,7 @@ On my system the potential difference between 5V and GND was 5.11 volts and 3.35
 
 [CH343 USB UART](https://github.com/bretmac/halixon-solis-modbus/files/12064935/CH343DS1.PDF)
 
-[AMS1117.pdf](https://github.com/bretmac/halixon-solis-modbus/files/12069006/AMS1117.pdf)
+[Advanced Monolithic Systems AMS1117](https://github.com/bretmac/halixon-solis-modbus/files/12069006/AMS1117.pdf)
 
 [Salae Logic Analyser](https://www.saleae.com/)
 

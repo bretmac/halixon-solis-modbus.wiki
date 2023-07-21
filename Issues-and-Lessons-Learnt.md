@@ -84,3 +84,10 @@ This is not seen on the logger proof of concept, of course, since the software c
 This is a must!
 
 ![image](https://github.com/bretmac/halixon-solis-modbus/assets/44399243/25adf2f2-99ee-425f-a4d6-2852e3949c9a)
+
+# Heap Corruption Detection
+
+Very important feature for checking memory corruption when free() is called.
+
+![image](https://github.com/bretmac/halixon-solis-modbus/assets/44399243/5e0410c5-1ab3-4d7f-9ce4-ca1ce67ff952)
+

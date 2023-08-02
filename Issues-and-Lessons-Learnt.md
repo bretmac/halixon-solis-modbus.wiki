@@ -91,3 +91,16 @@ Very important feature for checking memory corruption when free() is called.
 
 ![image](https://github.com/bretmac/halixon-solis-modbus/assets/44399243/5e0410c5-1ab3-4d7f-9ce4-ca1ce67ff952)
 
+# CMake Embedded Files
+
+I noticed a weird problem today during the http web server development work.  Files were one byte larger than they should be.
+
+Turns out I'd been using EMBED_TXTFILES instead of EMBED_FILES in CMakeLists.txt.
+
+The former NUL terminates the data... D'Oh.
+
+# Request Headers Length
+
+The default 512 bytes is not large enough.  POST requests were failing when submitting the settings form.
+
+1024 gives plenty of headroom.

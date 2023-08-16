@@ -47,6 +47,9 @@ On my system the potential difference between 5V and GND was 5.11 volts and 3.35
 
 [ESP-IDF Programming Guide](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/)
 
+[ESP-IDF OTA](https://docs.espressif.com/projects/esp-idf/en/v5.0.3/esp32/api-reference/system/ota.html)
+
+[ESP-IDF Partition Tables](https://docs.espressif.com/projects/esp-idf/en/v5.0.3/esp32/api-guides/partition-tables.html)
 
 
 ## ESP32

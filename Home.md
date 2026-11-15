@@ -21,7 +21,7 @@ It is expected this solution could be integrated into Home Assistant, though my 
 
 ## Platform
 
-* Uses the abundant ESP32 S3 microcontroller with built-in WiFi
+* Uses the abundant ESP32 S3 microcontroller with built-in WiFi (ESP32-S3-WROOM-1-N8R2)
 * 8MB Flash
 * 2MB PSRAM
 * 512KB SRAM
